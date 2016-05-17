@@ -44,12 +44,11 @@ Goals:
 
 # To discuss F2F (see GitHub issues)
 
+- New editor: Niklas Andréasson (Masters student at Chalmers, working with strong information flow team - Alejandro Russo)
 - [Same-origin edge case (IPC vs. shared DOM)](https://github.com/w3c/webappsec-cowl/issues/47)
-- [Leaks via iframe resizing](https://github.com/w3c/webappsec-cowl/issues/60)
 - [Integration with ServiceWorkers](https://github.com/w3c/webappsec-cowl/issues/36)
 - [Alternative design point (we disallow certain APIs in confined iframes)](https://github.com/w3c/webappsec-cowl/issues/36)
-- New editor: Niklas Andréasson (Masters student at Chalmers, working with strong information flow team - Alejandro Russo)
-
+- [Leaks via iframe resizing](https://github.com/w3c/webappsec-cowl/issues/60)
 
 # Status of FF implementation
 
@@ -61,7 +60,7 @@ Goals:
 - Labeled Objects
 - Sec-COWL HTTP response header
 - Receive XHR labeled-json support
-- Confinement checks in prefetching code to avoid leaks via TCP preconnet or HTTP request
+- [Confinement checks in prefetching code to avoid leaks via TCP preconnet or HTTP request](https://github.com/w3c/webappsec-cowl/issues/62)
 
 ### TODO
 
