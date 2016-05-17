@@ -38,6 +38,7 @@ See [ED](https://w3c.github.io/webappsec-cowl)
 - Leaks via iframe resizing
 - Integration with ServiceWorkers
 - Alternative design point (we disallow certain APIs in confined iframes)
+- New editor: Niklas Andréasson (Masters student at Chalmers, working with strong information flow team)
 
 
 # Status of FF implementation
