@@ -1,6 +1,16 @@
 # Brief summary of COWL
 
-See [ED](https://w3c.github.io/webappsec-cowl)
+See [Editor draft](https://w3c.github.io/webappsec-cowl)
+
+Framework:
+- Labels
+- Privileges
+- Labeled contexts/data (objects, requests, responses, etc.)
+
+Goals:
+- Privilege separation
+- Least privilege
+- Confinement
 
 # Changes to spec since last meeting
 
