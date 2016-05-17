@@ -8,13 +8,13 @@ Framework:
 - Labeled contexts/data (objects, requests, responses, etc.)
 
 Goals:
-- Privilege separation
-- Least privilege
-- Confinement
+- [Privilege separation](https://w3c.github.io/webappsec-cowl/#examples-isolation)
+- [Least privilege](https://w3c.github.io/webappsec-cowl/#examples-leastpriv)
+- [Confinement](https://w3c.github.io/webappsec-cowl/#examples-checker)
 
 # Changes to spec since last meeting
 
-- Labels are now composed of principals, which are now one of:
+- Labels are now composed of [principals](https://w3c.github.io/webappsec-cowl/#principal), which are now one of:
 
   1. "Traditional origins" (e.g., `https://mozilla.org:443`)
   2. App-specific principals (e.g., `app:user` or  `app:maps`)
@@ -32,23 +32,23 @@ Goals:
 
 - Top-level pages cannot get tainted: can only read labeled data that the context subsumes
 
-- Integration with WebSockets
+- [Integration with WebSockets](https://w3c.github.io/webappsec-cowl/#modifications-websockets)
 
   - Don't allow creating websockets that the context can't write to
   - Close sockets once context gets tainted if can no longer write to (or read from) end-server
 
 - More flexible APIs
 
-  - Set integrity labels in JS APIs/headers to sensible defaults when omitted
+  - Set integrity labels in JS APIs/[headers to sensible defaults when omitted](https://github.com/w3c/webappsec-cowl/issues/54)
 
 
 # To discuss F2F (see GitHub issues)
 
-- Same-origin edge case (IPC vs. shared DOM)
-- Leaks via iframe resizing
-- Integration with ServiceWorkers
-- Alternative design point (we disallow certain APIs in confined iframes)
-- New editor: Niklas Andréasson (Masters student at Chalmers, working with strong information flow team)
+- [Same-origin edge case (IPC vs. shared DOM)](https://github.com/w3c/webappsec-cowl/issues/47)
+- [Leaks via iframe resizing](https://github.com/w3c/webappsec-cowl/issues/60)
+- [Integration with ServiceWorkers](https://github.com/w3c/webappsec-cowl/issues/36)
+- [Alternative design point (we disallow certain APIs in confined iframes)](https://github.com/w3c/webappsec-cowl/issues/36)
+- New editor: Niklas Andréasson (Masters student at Chalmers, working with strong information flow team - Alejandro Russo)
 
 
 # Status of FF implementation
